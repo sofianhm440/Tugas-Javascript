@@ -1,0 +1,31 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.product-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+    .product-card img {
+        height: 190px;
+    }
+}

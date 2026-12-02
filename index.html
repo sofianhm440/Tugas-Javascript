@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Store</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Simple Store</a>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="container text-center py-5">
+      <h1>Our Products</h1>
+      <p class="text-secondary">Temukan produk favoritmu</p>
+    </section>
+
+    <!-- Filter -->
+    <section class="container mb-4">
+      <div class="d-flex justify-content-center gap-2 flex-wrap">
+        <button class="btn btn-dark filter-btn" data-category="All">All</button>
+        <button class="btn btn-outline-dark filter-btn" data-category="Fashion">
+          Fashion
+        </button>
+        <button
+          class="btn btn-outline-dark filter-btn"
+          data-category="Electronics"
+        >
+          Electronics
+        </button>
+        <button
+          class="btn btn-outline-dark filter-btn"
+          data-category="Accessories"
+        >
+          Accessories
+        </button>
+      </div>
+    </section>
+
+    <!-- Product List -->
+    <section class="container pb-5">
+      <div class="row g-4" id="product-list">
+        <!-- Produk ditampilkan melalui JavaScript -->
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
